@@ -1,0 +1,2 @@
+-e "# My First Project\n\This is a project I'm working on during the Github workshop." 
+-e "\n## Features\n- Learning Git\n- Having fun!" 
